@@ -35873,5 +35873,12 @@
     "author": "yonxao",
     "description": "Render Markdown-heading-style mind maps from yxmm code blocks. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "yonxao/yonxao-mindmap"
+  },
+  {
+    "id": "thirdbrain",
+    "name": "ThirdBrain",
+    "author": "ImCuriosity",
+    "description": "Turn your notes into a contradiction-free knowledge graph. Extract propositions, detect logical conflicts, and analyze connections using Gemini, Claude API, or Claude Code.",
+    "repo": "ImCuriosity/third-brain-release"
   }
 ]
